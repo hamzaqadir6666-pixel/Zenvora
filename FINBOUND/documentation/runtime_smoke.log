@@ -1,0 +1,171 @@
+Godot Engine v4.7.2.stable.custom_build - https://godotengine.org
+
+PASS QA save profiles do not overwrite the normal campaign path
+PASS Startup opens title menu
+PASS Fish collection opens
+PASS Settings, credits and chapter menu construct
+PASS New game opens paused briefing
+PASS Briefing resumes gameplay
+PASS Spawn is in water
+PASS Surface excludes air
+PASS F3 creates read-only water, collider and camera diagnostics
+PASS F3 hides diagnostics without changing gameplay
+PASS Swim input accelerates the fish
+PASS Swimming velocity remains bounded
+PASS Fish 0 builds original mesh
+PASS Fish 1 builds original mesh
+PASS Fish 2 builds original mesh
+PASS Fish 3 builds original mesh
+PASS Camera spring arm retracts against a wall
+PASS Fish collision prevents passage through riverbed
+PASS Puff visibly inflates
+PASS Puff deflates
+PASS Skip glide limits descent
+PASS Air-to-water transition recognized
+PASS Pause freezes simulation
+PASS Atomic save succeeds
+PASS Save restores progress and collectibles
+PASS Truncated primary save recovers from backup
+PASS Master audio settings apply
+PASS Chapter 01 diagnostics rebuild without stale world references
+PASS Chapter 01 clipped bank meshes remain finite and bounded
+PASS Chapter 01 constructs water, scenery and objective
+PASS Chapter 01 checkpoint activates
+PASS Chapter 01 pearl registers
+PASS Airborne contact cannot complete an ocean exit
+PASS Chapter 01 completion event saves
+PASS Chapter 02 diagnostics rebuild without stale world references
+PASS Chapter 02 clipped bank meshes remain finite and bounded
+PASS Chapter 02 constructs water, scenery and objective
+PASS Bowl section creates active rigid container
+PASS Bowl responds to physics input
+PASS Leaving bowl restores fish collision
+PASS Chapter 02 checkpoint activates
+PASS Chapter 02 pearl registers
+PASS Chapter 02 completion event saves
+PASS Chapter 03 diagnostics rebuild without stale world references
+PASS Chapter 03 clipped bank meshes remain finite and bounded
+PASS Chapter 03 constructs water, scenery and objective
+PASS Chapter 03 checkpoint activates
+PASS Chapter 03 pearl registers
+PASS Chapter 03 completion event saves
+PASS Chapter 04 diagnostics rebuild without stale world references
+PASS Chapter 04 clipped bank meshes remain finite and bounded
+PASS Chapter 04 constructs water, scenery and objective
+PASS Chapter 04 checkpoint activates
+PASS Chapter 04 pearl registers
+PASS Chapter 04 completion event saves
+PASS Chapter 05 diagnostics rebuild without stale world references
+PASS Chapter 05 clipped bank meshes remain finite and bounded
+PASS Chapter 05 constructs water, scenery and objective
+PASS Respawn restores unsolved float puzzle
+PASS Float on brass plate opens sluice
+PASS Chapter 05 checkpoint activates
+PASS Chapter 05 pearl registers
+PASS Chapter 05 completion event saves
+PASS Chapter 06 diagnostics rebuild without stale world references
+PASS Chapter 06 clipped bank meshes remain finite and bounded
+PASS Chapter 06 constructs water, scenery and objective
+PASS Chapter 06 checkpoint activates
+PASS Chapter 06 pearl registers
+PASS Chapter 06 completion event saves
+PASS Chapter 07 diagnostics rebuild without stale world references
+PASS Chapter 07 clipped bank meshes remain finite and bounded
+PASS Chapter 07 constructs water, scenery and objective
+PASS Bowl cannot bypass the water-exit requirement
+PASS Chapter 07 checkpoint activates
+PASS Chapter 07 pearl registers
+PASS Chapter 07 completion event saves
+PASS Chapter 08 diagnostics rebuild without stale world references
+PASS Chapter 08 clipped bank meshes remain finite and bounded
+PASS Chapter 08 constructs water, scenery and objective
+PASS Chapter 08 checkpoint activates
+PASS Chapter 08 pearl registers
+PASS Chapter 08 completion event saves
+PASS Chapter 09 diagnostics rebuild without stale world references
+PASS Chapter 09 clipped bank meshes remain finite and bounded
+PASS Chapter 09 constructs water, scenery and objective
+PASS Three Razor bites open the rope gate
+PASS Chapter 09 checkpoint activates
+PASS Chapter 09 pearl registers
+PASS Chapter 09 completion event saves
+PASS Chapter 10 diagnostics rebuild without stale world references
+PASS Chapter 10 clipped bank meshes remain finite and bounded
+PASS Chapter 10 constructs water, scenery and objective
+PASS Chapter 10 checkpoint activates
+PASS Chapter 10 pearl registers
+PASS Chapter 10 completion event saves
+PASS Chapter 11 diagnostics rebuild without stale world references
+PASS Chapter 11 clipped bank meshes remain finite and bounded
+PASS Chapter 11 constructs water, scenery and objective
+PASS Chapter 11 checkpoint activates
+PASS Chapter 11 pearl registers
+PASS Chapter 11 completion event saves
+PASS Chapter 12 diagnostics rebuild without stale world references
+PASS Chapter 12 clipped bank meshes remain finite and bounded
+PASS Chapter 12 places original submerged flora
+PASS Chapter 12 constructs water, scenery and objective
+PASS Chapter 12 checkpoint activates
+PASS Chapter 12 pearl registers
+PASS Chapter 12 completion event saves
+PASS Chapter 13 diagnostics rebuild without stale world references
+PASS Chapter 13 clipped bank meshes remain finite and bounded
+PASS Chapter 13 places original submerged flora
+PASS Chapter 13 constructs water, scenery and objective
+PASS Chapter 13 checkpoint activates
+PASS Chapter 13 pearl registers
+PASS Chapter 13 completion event saves
+PASS Chapter 14 diagnostics rebuild without stale world references
+PASS Chapter 14 clipped bank meshes remain finite and bounded
+PASS Chapter 14 places original submerged flora
+PASS Chapter 14 constructs water, scenery and objective
+PASS Chapter 14 checkpoint activates
+PASS Chapter 14 pearl registers
+PASS Chapter 14 completion event saves
+PASS Chapter 15 diagnostics rebuild without stale world references
+PASS Chapter 15 clipped bank meshes remain finite and bounded
+PASS Chapter 15 places original submerged flora
+PASS Chapter 15 constructs water, scenery and objective
+PASS Chapter 15 checkpoint activates
+PASS Chapter 15 pearl registers
+PASS Chapter 15 completion event saves
+PASS Chapter 16 diagnostics rebuild without stale world references
+PASS Chapter 16 clipped bank meshes remain finite and bounded
+PASS Chapter 16 places original submerged flora
+PASS Chapter 16 constructs water, scenery and objective
+PASS Chapter 16 checkpoint activates
+PASS Chapter 16 pearl registers
+PASS Chapter 16 completion event saves
+PASS Chapter 17 diagnostics rebuild without stale world references
+PASS Chapter 17 clipped bank meshes remain finite and bounded
+PASS Chapter 17 places original submerged flora
+PASS Chapter 17 constructs water, scenery and objective
+PASS Chapter 17 checkpoint activates
+PASS Chapter 17 pearl registers
+PASS Chapter 17 completion event saves
+PASS Chapter 18 diagnostics rebuild without stale world references
+PASS Chapter 18 clipped bank meshes remain finite and bounded
+PASS Chapter 18 places original submerged flora
+PASS Chapter 18 constructs water, scenery and objective
+PASS Chapter 18 checkpoint activates
+PASS Chapter 18 pearl registers
+PASS Chapter 18 completion event saves
+PASS Chapter 19 diagnostics rebuild without stale world references
+PASS Chapter 19 clipped bank meshes remain finite and bounded
+PASS Chapter 19 places original submerged flora
+PASS Chapter 19 constructs water, scenery and objective
+PASS Chapter 19 checkpoint activates
+PASS Chapter 19 pearl registers
+PASS Chapter 19 completion event saves
+PASS Chapter 20 diagnostics rebuild without stale world references
+PASS Chapter 20 clipped bank meshes remain finite and bounded
+PASS Chapter 20 places original submerged flora
+PASS Chapter 20 constructs water, scenery and objective
+PASS Chapter 20 checkpoint activates
+PASS Chapter 20 pearl registers
+PASS Chapter 20 completion event saves
+PASS Final objective opens ending and awards achievement
+PASS Audio bank and fixed voice pool initialize
+PASS Keyboard and controller bindings registered
+PASS Continue restores campaign chapter and safe checkpoint
+FINBOUND_TESTS: 168 checks, 0 failures

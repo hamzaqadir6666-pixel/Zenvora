@@ -1,0 +1,310 @@
+[
+  {
+    "name": "GLB integrity: bench.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: bookcaseOpen.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: bridge_wood.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: canoe.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: sedan.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB external image: assets/models/kenney/car/Textures/colormap.png",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: cardboardBoxOpen.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: chair.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: building-type-a.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB external image: assets/models/kenney/city-suburban/Textures/colormap.png",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: flower_redA.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: grass_large.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: lampRoundFloor.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: lily_large.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: log.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: plant_bush.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: pottedPlant.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: rock_largeA.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: rock_largeB.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: table.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: tree_oak.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: tree_palm.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: ribbon_kelp.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: sea_fan.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: staghorn_coral.glb",
+    "passed": true
+  },
+  {
+    "name": "GLB integrity: tide_anemone.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh finite vertices: ribbon_kelp.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh normals: ribbon_kelp.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh triangle indices: ribbon_kelp.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh unit normals: ribbon_kelp.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh finite vertices: sea_fan.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh normals: sea_fan.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh triangle indices: sea_fan.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh unit normals: sea_fan.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh finite vertices: staghorn_coral.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh normals: staghorn_coral.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh triangle indices: staghorn_coral.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh unit normals: staghorn_coral.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh finite vertices: tide_anemone.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh normals: tide_anemone.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh triangle indices: tide_anemone.glb",
+    "passed": true
+  },
+  {
+    "name": "Original mesh unit normals: tide_anemone.glb",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: bite.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: bubble.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: click.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: complete.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: glass.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: pearl.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: splash.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: tide_song.wav",
+    "passed": true
+  },
+  {
+    "name": "Non-silent PCM: underwater.wav",
+    "passed": true
+  },
+  {
+    "name": "PNG signature: sand_albedo.png",
+    "passed": true
+  },
+  {
+    "name": "PNG signature: sand_ao.png",
+    "passed": true
+  },
+  {
+    "name": "PNG signature: sand_normal.png",
+    "passed": true
+  },
+  {
+    "name": "PNG signature: sand_roughness.png",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://resources/default_bus_layout.tres",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://shaders/scales.gdshader",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/campaign.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://shaders/riverbed.gdshader",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://shaders/water.gdshader",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://assets/textures/sand_albedo.png",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://assets/textures/sand_normal.png",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://assets/textures/sand_roughness.png",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://assets/textures/sand_ao.png",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://shaders/marine_sway.gdshader",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/fish_model.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/campaign.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/campaign.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/campaign.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/world.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/player.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/interface.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/fish_model.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/diagnostics.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scripts/game.gd",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://scenes/main.tscn",
+    "passed": true
+  },
+  {
+    "name": "Literal resource: res://resources/default_bus_layout.tres",
+    "passed": true
+  }
+]

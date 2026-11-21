@@ -1,0 +1,686 @@
+{
+	"checks": [
+		{
+			"name": "QA save profiles do not overwrite the normal campaign path",
+			"passed": true
+		},
+		{
+			"name": "Startup opens title menu",
+			"passed": true
+		},
+		{
+			"name": "Fish collection opens",
+			"passed": true
+		},
+		{
+			"name": "Settings, credits and chapter menu construct",
+			"passed": true
+		},
+		{
+			"name": "New game opens paused briefing",
+			"passed": true
+		},
+		{
+			"name": "Briefing resumes gameplay",
+			"passed": true
+		},
+		{
+			"name": "Spawn is in water",
+			"passed": true
+		},
+		{
+			"name": "Surface excludes air",
+			"passed": true
+		},
+		{
+			"name": "F3 creates read-only water, collider and camera diagnostics",
+			"passed": true
+		},
+		{
+			"name": "F3 hides diagnostics without changing gameplay",
+			"passed": true
+		},
+		{
+			"name": "Swim input accelerates the fish",
+			"passed": true
+		},
+		{
+			"name": "Swimming velocity remains bounded",
+			"passed": true
+		},
+		{
+			"name": "Fish 0 builds original mesh",
+			"passed": true
+		},
+		{
+			"name": "Fish 1 builds original mesh",
+			"passed": true
+		},
+		{
+			"name": "Fish 2 builds original mesh",
+			"passed": true
+		},
+		{
+			"name": "Fish 3 builds original mesh",
+			"passed": true
+		},
+		{
+			"name": "Camera spring arm retracts against a wall",
+			"passed": true
+		},
+		{
+			"name": "Fish collision prevents passage through riverbed",
+			"passed": true
+		},
+		{
+			"name": "Puff visibly inflates",
+			"passed": true
+		},
+		{
+			"name": "Puff deflates",
+			"passed": true
+		},
+		{
+			"name": "Skip glide limits descent",
+			"passed": true
+		},
+		{
+			"name": "Air-to-water transition recognized",
+			"passed": true
+		},
+		{
+			"name": "Pause freezes simulation",
+			"passed": true
+		},
+		{
+			"name": "Atomic save succeeds",
+			"passed": true
+		},
+		{
+			"name": "Save restores progress and collectibles",
+			"passed": true
+		},
+		{
+			"name": "Truncated primary save recovers from backup",
+			"passed": true
+		},
+		{
+			"name": "Master audio settings apply",
+			"passed": true
+		},
+		{
+			"name": "Chapter 01 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 01 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 01 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 01 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 01 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Airborne contact cannot complete an ocean exit",
+			"passed": true
+		},
+		{
+			"name": "Chapter 01 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 02 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 02 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 02 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Bowl section creates active rigid container",
+			"passed": true
+		},
+		{
+			"name": "Bowl responds to physics input",
+			"passed": true
+		},
+		{
+			"name": "Leaving bowl restores fish collision",
+			"passed": true
+		},
+		{
+			"name": "Chapter 02 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 02 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 02 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 03 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 03 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 03 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 03 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 03 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 03 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 04 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 04 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 04 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 04 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 04 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 04 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 05 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 05 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 05 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Respawn restores unsolved float puzzle",
+			"passed": true
+		},
+		{
+			"name": "Float on brass plate opens sluice",
+			"passed": true
+		},
+		{
+			"name": "Chapter 05 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 05 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 05 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 06 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 06 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 06 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 06 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 06 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 06 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 07 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 07 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 07 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Bowl cannot bypass the water-exit requirement",
+			"passed": true
+		},
+		{
+			"name": "Chapter 07 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 07 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 07 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 08 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 08 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 08 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 08 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 08 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 08 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 09 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 09 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 09 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Three Razor bites open the rope gate",
+			"passed": true
+		},
+		{
+			"name": "Chapter 09 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 09 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 09 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 10 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 10 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 10 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 10 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 10 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 10 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 11 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 11 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 11 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 11 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 11 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 11 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 12 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 12 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 12 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 12 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 12 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 12 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 12 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 13 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 13 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 13 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 13 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 13 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 13 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 13 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 14 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 14 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 14 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 14 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 14 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 14 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 14 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 15 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 15 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 15 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 15 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 15 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 15 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 15 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 16 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 16 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 16 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 16 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 16 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 16 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 16 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 17 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 17 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 17 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 17 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 17 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 17 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 17 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 18 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 18 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 18 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 18 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 18 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 18 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 18 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 19 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 19 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 19 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 19 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 19 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 19 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 19 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Chapter 20 diagnostics rebuild without stale world references",
+			"passed": true
+		},
+		{
+			"name": "Chapter 20 clipped bank meshes remain finite and bounded",
+			"passed": true
+		},
+		{
+			"name": "Chapter 20 places original submerged flora",
+			"passed": true
+		},
+		{
+			"name": "Chapter 20 constructs water, scenery and objective",
+			"passed": true
+		},
+		{
+			"name": "Chapter 20 checkpoint activates",
+			"passed": true
+		},
+		{
+			"name": "Chapter 20 pearl registers",
+			"passed": true
+		},
+		{
+			"name": "Chapter 20 completion event saves",
+			"passed": true
+		},
+		{
+			"name": "Final objective opens ending and awards achievement",
+			"passed": true
+		},
+		{
+			"name": "Audio bank and fixed voice pool initialize",
+			"passed": true
+		},
+		{
+			"name": "Keyboard and controller bindings registered",
+			"passed": true
+		},
+		{
+			"name": "Continue restores campaign chapter and safe checkpoint",
+			"passed": true
+		}
+	],
+	"engine": "4.7.2-stable (custom_build)",
+	"failed": 0,
+	"headless": true,
+	"limitations": [
+		"No rendered-image inspection",
+		"No physical controller tested",
+		"No Windows execution",
+		"No real-time campaign traversal test",
+		"No audio listening test"
+	]
+}

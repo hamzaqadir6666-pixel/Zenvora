@@ -1,0 +1,634 @@
+{
+	"engine": "4.7.2-stable (custom_build)",
+	"failed": 0,
+	"fixed_physics_hz": 60,
+	"headless": true,
+	"input_driven": true,
+	"limitations": [
+		"Automated steering is not human playtesting",
+		"No visual inspection or performance claim",
+		"Glide launch uses known route coordinates"
+	],
+	"results": [
+		{
+			"chapter": 1,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				5.65759086608887,
+				-0.0302042551338673,
+				-18.6680335998535
+			],
+			"last_velocity": [
+				3.87971639633179,
+				-0.0477454885840416,
+				-3.16260361671448
+			],
+			"mechanism_solved": true,
+			"name": "A crack in the glass",
+			"passed": true,
+			"pearls_collected": 3,
+			"player_repositioned": false,
+			"puzzle": "none",
+			"simulated_seconds": 4.83,
+			"waypoint": 2
+		},
+		{
+			"chapter": 2,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "bowl",
+			"last_position": [
+				-7.75074052810669,
+				0.0294000841677189,
+				-22.6032409667969
+			],
+			"last_velocity": [
+				-4.03705406188965,
+				-0.0403197817504406,
+				-3.05202913284302
+			],
+			"mechanism_solved": true,
+			"name": "Closing time",
+			"passed": true,
+			"pearls_collected": 3,
+			"player_repositioned": false,
+			"puzzle": "bowl",
+			"simulated_seconds": 7.1,
+			"waypoint": 2
+		},
+		{
+			"chapter": 3,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				10.565016746521,
+				-0.00221257889643312,
+				-22.3804893493652
+			],
+			"last_velocity": [
+				-0.618951380252838,
+				0.0552164241671562,
+				-5.07649755477905
+			],
+			"mechanism_solved": true,
+			"name": "The delivery chute",
+			"passed": true,
+			"pearls_collected": 3,
+			"player_repositioned": false,
+			"puzzle": "current",
+			"simulated_seconds": 5.92,
+			"waypoint": 2
+		},
+		{
+			"chapter": 4,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				-2.62642097473145,
+				-0.0580199845135212,
+				-29.3790969848633
+			],
+			"last_velocity": [
+				4.6048755645752,
+				0.031633161008358,
+				-1.95913982391357
+			],
+			"mechanism_solved": true,
+			"name": "Rain on Copper Lane",
+			"passed": true,
+			"pearls_collected": 6,
+			"player_repositioned": false,
+			"puzzle": "none",
+			"simulated_seconds": 8.27,
+			"waypoint": 3
+		},
+		{
+			"chapter": 5,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "(6.930982, -3.206585, -20.00001)",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": true,
+			"last_phase": "push",
+			"last_position": [
+				9.70254802703857,
+				0.130064934492111,
+				-22.6132068634033
+			],
+			"last_velocity": [
+				1.2486629486084,
+				-0.170454636216164,
+				-0.75165331363678
+			],
+			"mechanism_solved": true,
+			"name": "The weight of water",
+			"passed": true,
+			"pearls_collected": 2,
+			"player_repositioned": false,
+			"puzzle": "push",
+			"simulated_seconds": 12.3,
+			"waypoint": 2
+		},
+		{
+			"chapter": 6,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				5.90163469314575,
+				0.00610407628118992,
+				-30.3185157775879
+			],
+			"last_velocity": [
+				3.73486685752869,
+				-0.0595302172005177,
+				-3.4672384262085
+			],
+			"mechanism_solved": true,
+			"name": "Gutter ballet",
+			"passed": true,
+			"pearls_collected": 6,
+			"player_repositioned": false,
+			"puzzle": "current",
+			"simulated_seconds": 9.72,
+			"waypoint": 3
+		},
+		{
+			"chapter": 7,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "bowl",
+			"last_position": [
+				-9.90996265411377,
+				0.0541665591299534,
+				-28.3699283599854
+			],
+			"last_velocity": [
+				-3.90006017684937,
+				0.0458912178874016,
+				-3.33776092529297
+			],
+			"mechanism_solved": true,
+			"name": "Last tram home",
+			"passed": true,
+			"pearls_collected": 3,
+			"player_repositioned": false,
+			"puzzle": "bowl",
+			"simulated_seconds": 8.63,
+			"waypoint": 2
+		},
+		{
+			"chapter": 8,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				-6.55386352539062,
+				0.0178933572024107,
+				-23.8959579467773
+			],
+			"last_velocity": [
+				2.75276374816895,
+				-0.0118916090577841,
+				-4.2986011505127
+			],
+			"mechanism_solved": true,
+			"name": "A voice in the reeds",
+			"passed": true,
+			"pearls_collected": 4,
+			"player_repositioned": false,
+			"puzzle": "none",
+			"simulated_seconds": 6.82,
+			"waypoint": 2
+		},
+		{
+			"chapter": 9,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "bite",
+			"last_position": [
+				11.0323858261108,
+				-0.00479597225785255,
+				-22.1763572692871
+			],
+			"last_velocity": [
+				3.63209366798401,
+				-0.0457988455891609,
+				-3.14160943031311
+			],
+			"mechanism_solved": true,
+			"name": "The gardener’s knot",
+			"passed": true,
+			"pearls_collected": 3,
+			"player_repositioned": false,
+			"puzzle": "bite",
+			"simulated_seconds": 7.43,
+			"waypoint": 2
+		},
+		{
+			"chapter": 10,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "(5.279754, -3.205961, -27.2415)",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": true,
+			"last_phase": "push",
+			"last_position": [
+				0.349336981773376,
+				0.0951452553272247,
+				-28.6788063049316
+			],
+			"last_velocity": [
+				-1.26999604701996,
+				-0.0625221356749535,
+				-0.715211570262909
+			],
+			"mechanism_solved": true,
+			"name": "Stone and petal",
+			"passed": true,
+			"pearls_collected": 7,
+			"player_repositioned": false,
+			"puzzle": "push",
+			"simulated_seconds": 16.25,
+			"waypoint": 3
+		},
+		{
+			"chapter": 11,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "bite",
+			"last_position": [
+				2.9630138874054,
+				-0.0160779599100351,
+				-33.3315010070801
+			],
+			"last_velocity": [
+				-0.145372003316879,
+				-0.0259899850934744,
+				-4.56044769287109
+			],
+			"mechanism_solved": true,
+			"name": "Under the roots",
+			"passed": true,
+			"pearls_collected": 5,
+			"player_repositioned": false,
+			"puzzle": "bite",
+			"simulated_seconds": 10.25,
+			"waypoint": 3
+		},
+		{
+			"chapter": 12,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				2.04584121704102,
+				-0.0255630854517221,
+				-25.27392578125
+			],
+			"last_velocity": [
+				-3.7773802280426,
+				-0.0458013080060482,
+				-3.49533128738403
+			],
+			"mechanism_solved": true,
+			"name": "A ridiculous landing",
+			"passed": true,
+			"pearls_collected": 4,
+			"player_repositioned": false,
+			"puzzle": "none",
+			"simulated_seconds": 7.43,
+			"waypoint": 2
+		},
+		{
+			"chapter": 13,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": true,
+			"glide_landed": true,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "glide",
+			"last_position": [
+				0.0,
+				-0.557877659797668,
+				-27.4140224456787
+			],
+			"last_velocity": [
+				0.0,
+				3.43634295463562,
+				-3.03408050537109
+			],
+			"mechanism_solved": true,
+			"name": "Between two banks",
+			"passed": true,
+			"pearls_collected": 0,
+			"player_repositioned": false,
+			"puzzle": "glide",
+			"simulated_seconds": 11.47,
+			"waypoint": 2
+		},
+		{
+			"chapter": 14,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "bite",
+			"last_position": [
+				-2.07709312438965,
+				-0.018968565389514,
+				-32.2968635559082
+			],
+			"last_velocity": [
+				3.74776172637939,
+				0.00182572449557483,
+				-2.81439971923828
+			],
+			"mechanism_solved": true,
+			"name": "Driftwood choir",
+			"passed": true,
+			"pearls_collected": 4,
+			"player_repositioned": false,
+			"puzzle": "bite",
+			"simulated_seconds": 10.5,
+			"waypoint": 3
+		},
+		{
+			"chapter": 15,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				2.0400185585022,
+				0.0135454442352057,
+				-38.2253913879395
+			],
+			"last_velocity": [
+				3.62692499160767,
+				0.0533920228481293,
+				-3.61859726905823
+			],
+			"mechanism_solved": true,
+			"name": "Whitewater waltz",
+			"passed": true,
+			"pearls_collected": 6,
+			"player_repositioned": false,
+			"puzzle": "current",
+			"simulated_seconds": 11.3,
+			"waypoint": 3
+		},
+		{
+			"chapter": 16,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				6.74369812011719,
+				-0.0120157739147544,
+				-22.02463722229
+			],
+			"last_velocity": [
+				-3.09973120689392,
+				-0.0119014093652368,
+				-4.04789066314697
+			],
+			"mechanism_solved": true,
+			"name": "The taste of salt",
+			"passed": true,
+			"pearls_collected": 5,
+			"player_repositioned": false,
+			"puzzle": "none",
+			"simulated_seconds": 6.82,
+			"waypoint": 2
+		},
+		{
+			"chapter": 17,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "(-3.936865, -3.204427, -20.00537)",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": true,
+			"last_phase": "push",
+			"last_position": [
+				-0.634403944015503,
+				0.00415434688329697,
+				-25.8704776763916
+			],
+			"last_velocity": [
+				0.887506246566772,
+				0.0299946404993534,
+				-1.15624690055847
+			],
+			"mechanism_solved": true,
+			"name": "The high tide club",
+			"passed": true,
+			"pearls_collected": 2,
+			"player_repositioned": false,
+			"puzzle": "push",
+			"simulated_seconds": 16.3,
+			"waypoint": 2
+		},
+		{
+			"chapter": 18,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": true,
+			"glide_landed": true,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "glide",
+			"last_position": [
+				0.0,
+				-0.619193017482758,
+				-31.3811779022217
+			],
+			"last_velocity": [
+				0.0,
+				3.37973475456238,
+				-3.271892786026
+			],
+			"mechanism_solved": true,
+			"name": "A leap of faith",
+			"passed": true,
+			"pearls_collected": 2,
+			"player_repositioned": false,
+			"puzzle": "glide",
+			"simulated_seconds": 12.32,
+			"waypoint": 2
+		},
+		{
+			"chapter": 19,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "bite",
+			"last_position": [
+				-5.57120227813721,
+				0.0185263082385063,
+				-33.7944793701172
+			],
+			"last_velocity": [
+				-2.76574611663818,
+				0.00481809489428997,
+				-3.80451488494873
+			],
+			"mechanism_solved": true,
+			"name": "The blue cathedral",
+			"passed": true,
+			"pearls_collected": 4,
+			"player_repositioned": false,
+			"puzzle": "bite",
+			"simulated_seconds": 11.7,
+			"waypoint": 3
+		},
+		{
+			"chapter": 20,
+			"checkpoint_visited": true,
+			"completed": true,
+			"deaths": 0,
+			"float_position": "",
+			"glide_airborne": false,
+			"glide_landed": false,
+			"in_bowl": false,
+			"in_water": true,
+			"inflated": false,
+			"last_phase": "route",
+			"last_position": [
+				-0.52483868598938,
+				-0.0474436618387699,
+				-42.426830291748
+			],
+			"last_velocity": [
+				0.563583552837372,
+				-0.0191361699253321,
+				-5.06938648223877
+			],
+			"mechanism_solved": true,
+			"name": "No walls at all",
+			"passed": true,
+			"pearls_collected": 5,
+			"player_repositioned": false,
+			"puzzle": "final",
+			"simulated_seconds": 10.32,
+			"waypoint": 3
+		}
+	]
+}

@@ -1,0 +1,4 @@
+.tools/
+FINBOUND/.godot/
+FINBOUND/builds/
+*.tmp
