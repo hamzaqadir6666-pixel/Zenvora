@@ -84,11 +84,33 @@ def fetch_models(revision):
             if model.read(4) != b'GGUF':
                 raise ValueError(f'{name} is not a GGUF file')
     original = metadata('HuggingFaceTB/SmolVLM-256M-Instruct')
+    license_source = install_model_license(original)
+    return {'repository': REPO, 'revision': resolved, 'licenseRevision': original['sha'], 'licenseSource': license_source}
+
+
+def install_model_license(original):
     license_name = next((item['rfilename'] for item in original['siblings'] if item['rfilename'].lower() in ('license', 'license.txt', 'license.md')), None)
-    if not license_name:
-        raise ValueError('Upstream model license not found; refusing to package without it.')
-    download(f'https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/{original["sha"]}/{license_name}', ROOT / 'licenses' / 'model-LICENSE')
-    return {'repository': REPO, 'revision': resolved, 'licenseRevision': original['sha']}
+    destination = ROOT / 'licenses' / 'model-LICENSE'
+    if license_name:
+        url = f'https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/{original["sha"]}/{license_name}'
+        download(url, destination)
+        return url
+    # This upstream repo declares Apache 2.0 in its model card but has no LICENSE
+    # file. Do not infer a license: require that exact upstream declaration.
+    declared = original.get('cardData', {}).get('license')
+    if declared != 'apache-2.0':
+        raise ValueError(f'No model LICENSE file and no explicit Apache 2.0 declaration (found {declared!r}); refusing to package.')
+    canonical = Path(__file__).resolve().parent / 'licenses' / 'Apache-2.0.txt'
+    if digest(canonical) != 'c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4':
+        raise ValueError('Bundled canonical Apache 2.0 license text failed verification.')
+    shutil.copyfile(canonical, destination)
+    (ROOT / 'licenses' / 'model-NOTICE').write_text(
+        'SmolVLM-256M-Instruct — HuggingFaceTB contributors.\n'
+        f'Upstream model-card revision: {original["sha"]}\n'
+        'https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct\n'
+        'The upstream model card explicitly declares license: apache-2.0.\n'
+        'Canonical Apache 2.0 license text is included as model-LICENSE.\n', encoding='utf-8')
+    return 'apache/.github LICENSE, git blob 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64; declaration in upstream model-card metadata'
 
 
 def extract_zip(archive, target):
