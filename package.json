@@ -1,0 +1,87 @@
+{
+  "name": "zenvora",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private, offline image understanding with bundled SmolVLM",
+  "author": "Zenvora contributors",
+  "license": "MIT",
+  "main": "desktop/main.cjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "electron .",
+    "preview": "node server/preview.cjs",
+    "assets:fetch": "node scripts/fetch-assets.cjs",
+    "assets:verify": "node scripts/verify-assets.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "test:smoke": "node scripts/offline-smoke.cjs",
+    "dist": "node scripts/package.cjs",
+    "dist:dir": "node scripts/package.cjs --dir",
+    "test:ui": "node tests/browser.cjs",
+    "release:local": "npm run assets:fetch && npm run assets:verify && npm test && npm run test:smoke && npm run dist"
+  },
+  "devDependencies": {
+    "electron": "45.6.2",
+    "electron-builder": "26.18.0",
+    "playwright": "1.65.2"
+  },
+  "build": {
+    "appId": "app.zenvora.desktop",
+    "productName": "Zenvora",
+    "asar": true,
+    "files": [
+      "desktop/**",
+      "server/**",
+      "ui/**",
+      "package.json",
+      "LICENSE",
+      "THIRD_PARTY.md"
+    ],
+    "extraResources": [
+      {
+        "from": "resources",
+        "to": "local",
+        "filter": [
+          "**/*",
+          "!**/.gitkeep",
+          "!**/*.part"
+        ]
+      }
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Graphics",
+      "icon": "ui/assets/icon.png"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.graphics-design",
+      "extendInfo": {
+        "NSCameraUsageDescription": "Capture a photo for private, on-device image analysis."
+      },
+      "signIgnore": [
+        ".*/Resources/local/bin/.*"
+      ],
+      "icon": "ui/assets/icon.icns"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "ui/assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "afterPack": "./scripts/after-pack.cjs"
+  }
+}

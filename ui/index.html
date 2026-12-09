@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="zenvora-session" content="__SESSION_TOKEN__">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Zenvora — Local vision</title>
+  <link rel="icon" href="/assets/icon.png"><link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 6-6 4 4 3-3 5 5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4M18 9h4m-4 6h4"/><rect x="10" y="10" width="4" height="4" rx="1"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="m8 6 2-3h4l2 3h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V4h16v3M12 4v16m-4 0h8"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 10 9-5m-9 5L3 7m9 5v10M7.5 4.5l9 5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 .5c0 2-2.5 2-2.5 4m0 3h.01"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3C9 1 2 7 5 15c8 8 16-1 15-12ZM3 21 15 9"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+  </defs></svg>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Zenvora home"><span class="brand-mark">z<span></span></span><span>zenvora<span class="brand-period">.</span></span></a>
+    <div class="sidebar-label">YOUR PRIVATE SPACE</div>
+    <nav aria-label="Main navigation">
+      <button class="nav-item active" id="nav-workspace"><svg><use href="#i-grid"/></svg>Workspace<span class="nav-dot"></span></button>
+      <button class="nav-item" id="nav-library"><svg><use href="#i-image"/></svg>Image library<span class="nav-count" id="library-count">1</span></button>
+      <button class="nav-item" id="nav-model"><svg><use href="#i-chip"/></svg>Model & runtime</button>
+    </nav>
+    <div class="sidebar-session"><span class="sidebar-label">THIS SESSION</span><div><span class="session-dot"></span><span id="session-name">A fresh perspective</span></div><p>Kept in memory. Not in the cloud.</p></div>
+    <div class="sidebar-bottom">
+      <div class="privacy-card"><span class="privacy-icon"><svg><use href="#i-leaf"/></svg></span><h3>Small model.<br>Thoughtful possibilities.</h3><p>Your images stay yours.<br>Every pixel, on your device.</p><span class="privacy-label"><span></span>PRIVATE BY DESIGN</span></div>
+      <button class="nav-item help" id="help-button"><svg><use href="#i-help"/></svg>How it works<svg class="help-arrow"><use href="#i-arrow"/></svg></button>
+      <div class="sidebar-footer">ZENVORA DESKTOP <span>v1.0.0</span></div>
+    </div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar"><div class="breadcrumb">Your space <span>/</span> <strong>Workspace</strong></div><div class="top-actions"><span class="private-note"><svg><use href="#i-lock"/></svg>No cloud. Just you.</span><button class="avatar" id="privacy-button" aria-label="View privacy information">Z</button></div></header>
+    <main>
+      <div id="preview-notice" class="preview-notice" hidden>Browser preview · The backend runs in the development sandbox. On-device privacy applies to the installed desktop app.</div>
+      <section class="page-heading"><div><div class="eyebrow"><span></span>INTELLIGENCE, KEPT CLOSE</div><h1>A fresh perspective.</h1><p>Understand your images. Without sharing them.</p></div><button class="button secondary" id="new-session"><svg><use href="#i-plus"/></svg>New session</button></section>
+      <section class="model-strip" aria-label="Local engine status"><div class="model-avatar"><svg><use href="#i-chip"/></svg></div><div class="model-name">SmolVLM <span>256M Instruct</span></div><span class="model-divider"></span><span class="model-quant">Q8_0 <span>·</span> Local inference</span><button id="status-button" class="status-badge starting"><span class="status-dot"></span><span id="status-text">Checking local model</span><span class="status-chevron">↗</span></button></section>
+      <div class="workspace-grid">
+        <section class="panel image-panel"><div class="panel-heading"><h2><span class="step">01</span>Your image</h2><span class="small-label">ONLY ON THIS DEVICE</span></div>
+          <div class="image-stage" id="dropzone" tabindex="0" role="button" aria-label="Upload an image or drag a file here">
+            <img id="image-preview" alt="Selected sample: colorful sliced fruit" src="/assets/sample-fruit.jpg">
+            <div class="sample-tag" id="sample-tag"><span></span>Sample image</div>
+            <button class="image-remove icon-button" id="remove-image" title="Remove image" aria-label="Remove image"><svg><use href="#i-x"/></svg></button>
+            <div class="empty-upload" id="empty-upload" hidden><span class="upload-symbol"><svg><use href="#i-image"/></svg></span><strong>A picture is a good beginning.</strong><p>Drop an image here, or browse your files</p><span>JPG, PNG or WebP · up to 10 MB</span></div>
+            <div class="drop-overlay">Drop your image here</div>
+          </div>
+          <div class="file-details"><div class="file-type"><svg><use href="#i-image"/></svg></div><div><strong id="file-name">fruit-study.jpg</strong><span id="file-meta">512 × 480 px · Sample from OpenCV</span></div><span class="file-local"><svg><use href="#i-lock"/></svg>Local</span></div>
+          <div class="image-actions"><button class="button secondary" id="upload-button"><svg><use href="#i-upload"/></svg>Upload image</button><button class="button secondary" id="camera-button"><svg><use href="#i-camera"/></svg>Use camera</button></div>
+          <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" hidden>
+        </section>
+        <section class="panel response-panel" aria-label="Model response"><div class="panel-heading"><h2><span class="step">02</span>A little understanding</h2><span class="response-chip"><svg><use href="#i-spark"/></svg>MODEL RESPONSE</span></div>
+          <div class="response-empty" id="response-empty"><div class="orbit-art"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="spark-core"><svg><use href="#i-spark"/></svg></span><span class="orbit-dot dot-one"></span><span class="orbit-dot dot-two"></span><span class="tiny-spark">✦</span></div><h3>Every image has a story.</h3><p>Ask a question, explore the details,<br>or see what you might have missed.</p><span class="empty-hint">A little curiosity goes a long way.</span></div>
+          <div class="response-content" id="response-content" hidden><div class="question-label" id="question-label"></div><div id="response-text" class="response-text" role="log" aria-live="polite" aria-label="Streaming model response"></div></div>
+          <div class="response-footer"><span id="response-meta"><span class="quiet-dot"></span>Ready for your curiosity</span><div><button class="icon-button" id="copy-response" aria-label="Copy response" title="Copy response" disabled><svg><use href="#i-copy"/></svg></button><button class="icon-button" id="save-response" aria-label="Save response as text" title="Save as text" disabled><svg><use href="#i-download"/></svg></button></div></div>
+        </section>
+      </div>
+      <section class="panel prompt-panel"><div class="prompt-heading"><h2><span class="step">03</span>What would you like to know?</h2><span class="shortcut"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> to run</span></div>
+        <div class="presets"><span>A place to start</span><button class="preset" data-preset="Describe this image in detail."><svg><use href="#i-spark"/></svg>Describe image</button><button class="preset" data-preset="Read and transcribe the visible text in this image."><svg><use href="#i-text"/></svg>Extract text <span>OCR</span></button><button class="preset" data-preset="List the main objects visible in this image."><svg><use href="#i-box"/></svg>List objects</button></div>
+        <form id="prompt-form"><label class="sr-only" for="prompt">Your question about the image</label><textarea id="prompt" maxlength="4000" placeholder="What catches your eye? Ask anything about this image…" rows="2"></textarea><div class="composer-bottom"><div class="response-length"><label for="max-tokens">Response length</label><select id="max-tokens"><option value="128">Concise</option><option value="384" selected>Balanced</option><option value="768">Detailed</option></select><span class="char-count" id="char-count">0 / 4,000</span></div><button type="submit" class="button primary" id="run-button"><svg><use href="#i-spark"/></svg><span>Explore image</span><svg class="run-arrow"><use href="#i-arrow"/></svg></button><button type="button" class="button stop-button" id="stop-button" hidden><span class="stop-square"></span>Stop generating</button></div></form>
+      </section>
+      <div class="setup-notice" id="setup-notice" hidden><svg><use href="#i-chip"/></svg><p><strong>The workspace is ready. The model isn’t installed yet.</strong> This build needs its bundled model and runtime files.</p><button id="setup-button">View setup <span>↗</span></button></div>
+      <footer class="workspace-footer"><span><svg><use href="#i-lock"/></svg>Your images and prompts never leave this device.</span><span>Powered by SmolVLM <span class="footer-dot">·</span> Built for a quieter kind of AI.</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <dialog id="info-dialog"><div class="dialog-header"><span class="eyebrow" id="dialog-eyebrow">ON YOUR DEVICE</span><button class="icon-button" id="close-info" aria-label="Close dialog"><svg><use href="#i-x"/></svg></button></div><div id="dialog-content"></div></dialog>
+  <dialog id="camera-dialog"><div class="dialog-header"><h2>A new point of view</h2><button class="icon-button" id="close-camera" aria-label="Close camera"><svg><use href="#i-x"/></svg></button></div><p>Your camera is used only to capture this image. Audio is never requested.</p><video id="camera-video" autoplay playsinline muted></video><div class="camera-actions"><button class="button secondary" id="cancel-camera">Cancel</button><button class="button primary" id="capture-button" disabled><svg><use href="#i-camera"/></svg>Capture photo</button></div></dialog>
+</body>
+</html>

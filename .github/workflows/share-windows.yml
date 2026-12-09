@@ -1,0 +1,47 @@
+name: Share Windows installer on Gofile
+on:
+  workflow_dispatch:
+  push:
+    branches: ['arena/7d80a1b7-zenvora']
+    paths: ['.github/workflows/share-windows.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Retrieve the verified Windows ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/hamzaqadir6666-pixel/Zenvora/actions/artifacts/16287943731/zip > zenvora-windows-x64.zip
+          echo '02ae1137dec4d937b6f36213f7517950ec86ea529d6f545103668d5cfa5f2d89  zenvora-windows-x64.zip' | sha256sum --check
+      - name: Upload the installer ZIP to Gofile
+        run: |
+          curl --fail-with-body --silent --show-error --connect-timeout 30 --max-time 600 \
+            -F 'file=@zenvora-windows-x64.zip' \
+            https://upload.gofile.io/uploadfile > upload-result.json
+          python3 - <<'PY'
+          import json, os, re
+          result = json.load(open('upload-result.json'))
+          if result.get('status') != 'ok':
+              # Do not print the entire response: a successful guest upload can
+              # include account-management credentials which must remain private.
+              status = str(result.get('status', 'unknown')).replace('\n', ' ')
+              print(f'::error title=Gofile upload failed::Service status: {status}')
+              raise SystemExit(1)
+          url = result.get('data', {}).get('downloadPage', '')
+          if not re.fullmatch(r'https://gofile\.io/d/[A-Za-z0-9]+', url):
+              print('::error title=Gofile upload failed::No valid Gofile download page was returned.')
+              raise SystemExit(1)
+          print(f'::notice title=Windows installer download::{url}')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write(f'## Windows installer ZIP\n\n[Download from Gofile]({url})\n\n'
+                            'Source: verified artifact 16287943731 from build 48310703274.\n'
+                            'ZIP SHA-256: `02ae1137dec4d937b6f36213f7517950ec86ea529d6f545103668d5cfa5f2d89`.\n')
+          PY
+      - name: Remove local upload response
+        if: always()
+        run: rm -f upload-result.json
