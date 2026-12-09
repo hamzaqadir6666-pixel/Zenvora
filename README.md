@@ -7,28 +7,40 @@ SmolVLM-256M-Instruct Q8_0 model and a private llama.cpp CPU inference process.
 The installed desktop app is designed to need **no internet, account, API key,
 Python installation, or separately installed inference engine**.
 
-## Current delivery status — important
+## Download the built application
 
-The application, automated asset acquisition, tests, and packaging workflow are
-implemented. **This checkout is not yet an offline-ready release.** This coding
-environment allows only a small set of network hosts. Actual download attempts
-failed for both:
+**All four native build jobs succeeded on 2026-12-09**, including automatic
+model/runtime acquisition, integrity checks, actual image inference and packaging.
+The Linux job also passed actual backend/model inference in a network namespace
+with only loopback available.
 
-- `huggingface.co` (model metadata/weights; TLS connection blocked), and
-- GitHub release downloads redirected to `objects.githubusercontent.com`
-  (runtime archive; TLS connection blocked).
+**[Successful build and all downloads](https://github.com/hamzaqadir6666-pixel/Zenvora/actions/runs/48310703274)**
 
-**Neither GGUF weights nor a real llama-server runtime are present. Real-model
-inference, network-isolated model verification, and final installers could not
-be completed here.** The app truthfully shows an unavailable/missing-assets state.
-There are no fabricated model responses, runtime auto-downloads, or “ready” badges
-without an authenticated, running model. Packaging fails closed when assets are
-missing. See [VERIFICATION.md](VERIFICATION.md) for actual test results.
+| Your computer | Download (ZIP containing the installer) |
+|---|---|
+| Windows, Intel/AMD 64-bit | [zenvora-windows-x64](https://github.com/hamzaqadir6666-pixel/Zenvora/actions/runs/48310703274/artifacts/16287943731) |
+| Linux, Intel/AMD 64-bit | [zenvora-linux-x64](https://github.com/hamzaqadir6666-pixel/Zenvora/actions/runs/48310703274/artifacts/16288876036) |
+| Mac, Apple silicon | [zenvora-macos-arm64](https://github.com/hamzaqadir6666-pixel/Zenvora/actions/runs/48310703274/artifacts/16289035898) |
+| Mac, Intel | [zenvora-macos-x64](https://github.com/hamzaqadir6666-pixel/Zenvora/actions/runs/48310703274/artifacts/16289660059) |
 
-All acquisition is scripted; nobody needs to download individual files manually.
-The included GitHub Actions workflow performs acquisition, real inference checks,
-and packaging on supported native runners when executed in a network-enabled
-build environment. That workflow has **not** been run in this session.
+Sign in to GitHub, download the correct artifact, extract the ZIP, and run the
+included installer/AppImage. **These packages already contain the model and
+runtime; no Node, Python, Git or model downloads are required by the installed
+user.** See [INSTALL.md](INSTALL.md) for step-by-step instructions.
+
+The packages are unsigned/not notarized development builds. CI verified the real
+inference backend and packaged file integrity; manual final-installation, native
+GUI/camera and hardware compatibility tests remain necessary. See
+[VERIFICATION.md](VERIFICATION.md) for the exact scope and artifact digests.
+GitHub artifact links require login and expire under the repository's retention
+policy; these are Actions artifacts, not public GitHub Releases.
+
+This coding sandbox still cannot download Hugging Face or release binaries, so
+**the source checkout/hosted preview still has no local model weights**. To finish
+the builds, the implementation was pushed to the session branch and executed on
+GitHub-hosted native runners. Download those completed packages to use the real
+model. Large model/runtime binaries remain intentionally excluded from source
+Git history, but are included in each installer through `extraResources`.
 
 ## Features
 
@@ -96,7 +108,8 @@ configured. It automatically:
 2. Downloads the official **llama.cpp b5932** archive, verifies a pinned official
    release SHA-256, rejects unsafe archive paths, and retains **all accompanying
    shared libraries**, not just `llama-server`.
-3. Includes upstream model and llama.cpp licenses.
+3. Includes the canonical Apache 2.0 license only after verifying the upstream
+   model-card license declaration, plus the exact pinned llama.cpp MIT license.
 4. Writes an inventory with per-file sizes/hashes and source revisions only after
    every step succeeds. A partial download never creates a valid manifest.
 
@@ -150,14 +163,16 @@ libraries, licenses, and manifest. **No assets are fetched on installation or
 launch.** The download size includes Electron as well as the model files and is
 not limited to the approximate 275 MB weight estimate. Allow several GB of disk
 space while building. A practical starting recommendation is 4 GB available RAM;
-actual minimums and platform compatibility remain unverified until real builds.
+actual minimums and wider hardware compatibility are not certified by these CI builds.
 
 Use `npm run dist:dir` to make an unpacked native test build. Cross-compiling a
 runtime for another architecture from a different host is intentionally rejected
 by the asset verifier; build on each native target. The workflow
 `.github/workflows/desktop.yml` defines Linux x64, Windows x64, and macOS x64/arm64
 jobs, real inference checks, Linux air-gap verification, and artifact uploads.
-Trigger it via GitHub Actions workflow dispatch or a version tag.
+It also runs on code pushes to the implementation branch. Documentation-only
+pushes do not trigger redundant builds. Manual dispatch is available when GitHub
+recognizes the workflow on the selected branch; version tags also trigger it.
 
 Generated builds are **unsigned/not notarized by default**. Public distribution
 requires platform signing/notarization with the release owner's credentials.
@@ -171,6 +186,7 @@ requested or stored by this project.
 
 ```sh
 npm test                            # no assets/network required
+python3 -m unittest discover -s tests -p "test_*.py" # license tests; Windows: python
 npx playwright install chromium     # build/test setup only
 npm run test:ui                     # all non-loopback browser requests blocked
 npm run test:smoke                  # real model only; requires verified assets
