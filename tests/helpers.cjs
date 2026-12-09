@@ -5,7 +5,7 @@ const crypto = require('node:crypto');
 const { MODEL, PROJECTOR } = require('../server/assets.cjs');
 
 // A clearly identified protocol fixture, NOT a vision model or production inference fallback.
-async function fixtureAssets(t, { runtime = true } = {}) {
+async function fixtureAssets(t, { runtime = true, healthDelay = 0 } = {}) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'zenvora-test-'));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   await Promise.all(['bin', 'models', 'licenses'].map(dir => fs.mkdir(path.join(root, dir))));
@@ -17,8 +17,10 @@ async function fixtureAssets(t, { runtime = true } = {}) {
   const fixture = `#!${process.execPath}
 const http = require('node:http');
 const arg = flag => process.argv[process.argv.indexOf(flag) + 1];
+const loadedAt = Date.now() + ${healthDelay};
 const server = http.createServer((req, res) => {
  if (req.headers.authorization !== 'Bearer ' + arg('--api-key')) {res.writeHead(401);return res.end();}
+ if (req.url === '/health') {const ready = Date.now() >= loadedAt;res.writeHead(ready ? 200 : 503, {'Content-Type':'application/json'});return res.end(JSON.stringify({status:ready ? 'ok' : 'loading model'}));}
  if (req.url === '/v1/models') {res.setHeader('Content-Type','application/json');return res.end(JSON.stringify({data:[{id:'smolvlm'}]}));}
  res.writeHead(200,{'Content-Type':'text/event-stream'});
  res.end('data: '+JSON.stringify({choices:[{delta:{content:'PROTOCOL FIXTURE ONLY'}}]})+'\\n\\ndata: [DONE]\\n\\n');

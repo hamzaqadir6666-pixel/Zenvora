@@ -55,7 +55,13 @@ class Engine {
       const deadline = Date.now() + this.startupTimeout;
       while (!this.stopping && this.state === 'starting' && Date.now() < deadline) {
         try {
-          const response = await fetch(`http://127.0.0.1:${this.port}/v1/models`, { headers: { Authorization: `Bearer ${this.key}` }, signal: AbortSignal.timeout(1500), redirect: 'error' });
+          const requestOptions = { headers: { Authorization: `Bearer ${this.key}` }, signal: AbortSignal.timeout(1500), redirect: 'error' };
+          // /v1/models may advertise an alias BEFORE weights/projector finish loading.
+          // The health endpoint remains 503 until the complete engine is ready.
+          const health = await fetch(`http://127.0.0.1:${this.port}/health`, requestOptions);
+          const healthBody = health.ok ? await health.json() : null;
+          if (healthBody?.status !== 'ok') { await delay(300); continue; }
+          const response = await fetch(`http://127.0.0.1:${this.port}/v1/models`, { ...requestOptions, signal: AbortSignal.timeout(1500) });
           const body = response.ok ? await response.json() : null;
           if (body?.data?.some(model => model.id === 'smolvlm')) {
             this.state = 'ready';

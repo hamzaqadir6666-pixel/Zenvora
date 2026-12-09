@@ -33,7 +33,7 @@ const { verifyAssets } = require('../server/assets.cjs');
     console.log(isolated ? 'PASS: real model → loopback HTTP → sample image → streamed output, with all non-loopback networking unavailable.' : 'PASS: real local model inference. Network isolation was NOT enforced; use scripts/test-offline-linux.sh for the air-gap check.');
   } catch (error) {
     if (process.env.GITHUB_ACTIONS === 'true') {
-      const diagnostic = `${error.message}\n${app.engine.log || ''}`.replaceAll(app.engine.key, '[redacted]').slice(-6000);
+      const diagnostic = `${error.message}\n${(app.engine.log || '').slice(-2500)}`.replaceAll(app.engine.key, '[redacted]');
       const escaped = diagnostic.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A');
       console.log(`::error title=Real inference failed::${escaped}`);
     }

@@ -59,3 +59,14 @@ test('initialization timeout terminates a hung child and never shows ready', { s
   assert.match(engine.status().detail, /did not initialize/);
   assert.notEqual(engine.child.exitCode ?? engine.child.signalCode, null);
 });
+test('advertised model alias cannot mark an engine ready while health still reports loading', { skip: process.platform === 'win32' }, async t => {
+  const { setTimeout: delay } = require('node:timers/promises');
+  const { root } = await fixtureAssets(t, { healthDelay: 1200 });
+  const engine = new Engine(root, { port: await freePort(), startupTimeout: 5000 });
+  t.after(() => engine.stop());
+  const started = engine.start();
+  await delay(600);
+  assert.equal(engine.status().state, 'starting');
+  await started;
+  assert.equal(engine.status().state, 'ready');
+});
