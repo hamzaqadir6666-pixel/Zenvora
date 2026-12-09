@@ -168,6 +168,10 @@ def main():
             except Exception as error:
                 errors.append(f'{key}: {error}')
     if errors:
+        if os.environ.get('GITHUB_ACTIONS') == 'true':
+            for error in errors:
+                escaped = error.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+                print(f'::error title=Asset setup failed::{escaped}', flush=True)
         print('\nAsset setup did not complete. No package can be built:\n  ' + '\n  '.join(errors), file=sys.stderr)
         print('Build-time access to huggingface.co and its CDN, github.com and GitHub release assets is required. Installed apps never use those hosts.', file=sys.stderr)
         return 1
