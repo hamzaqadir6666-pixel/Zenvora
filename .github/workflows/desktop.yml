@@ -4,6 +4,10 @@ on:
   push:
     branches: ['arena/7d80a1b7-zenvora']
     tags: ['v*']
+    paths-ignore: ['**.md']
+concurrency:
+  group: offline-desktop-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -33,6 +37,7 @@ jobs:
           python-version: '3.11'
       - run: npm ci
       - run: npm test
+      - run: python -m unittest discover -s tests -p "test_*.py"
       - name: Install test browser
         if: runner.os == 'Linux'
         run: npx playwright install --with-deps chromium

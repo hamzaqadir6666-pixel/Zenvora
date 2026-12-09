@@ -31,5 +31,12 @@ const { verifyAssets } = require('../server/assets.cjs');
     assert.ok(answer.trim().length > 5, 'The real vision model returned no meaningful text.');
     console.log('Actual SmolVLM response:', answer.trim());
     console.log(isolated ? 'PASS: real model → loopback HTTP → sample image → streamed output, with all non-loopback networking unavailable.' : 'PASS: real local model inference. Network isolation was NOT enforced; use scripts/test-offline-linux.sh for the air-gap check.');
+  } catch (error) {
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      const diagnostic = `${error.message}\n${app.engine.log || ''}`.replaceAll(app.engine.key, '[redacted]').slice(-6000);
+      const escaped = diagnostic.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A');
+      console.log(`::error title=Real inference failed::${escaped}`);
+    }
+    throw error;
   } finally { await app.close(); }
 })().catch(error => { console.error(`Offline smoke test FAILED: ${error.message}`); process.exitCode = 1; });

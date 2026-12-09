@@ -159,11 +159,12 @@ def fetch_runtime(target_platform, arch):
         shutil.copytree(server.parent, target, symlinks=True, dirs_exist_ok=True)
         if target_platform != 'win32':
             (target / executable).chmod(0o755)
-    url = f'https://api.github.com/repos/ggml-org/llama.cpp/contents/LICENSE?ref={TAG}'
-    import base64
-    with request(url) as response:
-        license_data = json.load(response)
-    (ROOT / 'licenses' / 'llama-LICENSE').write_bytes(base64.b64decode(license_data['content']))
+    # Keep the exact pinned upstream license locally; unauthenticated GitHub API
+    # quotas are shared across hosted runner IPs and must not break a build.
+    license_file = Path(__file__).resolve().parent / 'licenses' / 'llama-MIT.txt'
+    if digest(license_file) != 'e562a2ddfaf8280537795ac5ecd34e3012b6582a147ef69ba6a6a5c08c84757d':
+        raise ValueError('Pinned llama.cpp b5932 license failed verification.')
+    shutil.copyfile(license_file, ROOT / 'licenses' / 'llama-LICENSE')
     return {'tag': TAG, 'asset': name, 'archiveSha256': checksum}
 
 
