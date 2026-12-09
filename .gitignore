@@ -1,0 +1,15 @@
+node_modules/
+.cache/
+release/
+artifacts/
+test-results/
+playwright-report/
+__pycache__/
+*.log
+resources/models/*
+!resources/models/.gitkeep
+resources/bin/*
+!resources/bin/.gitkeep
+resources/manifest.json
+resources/licenses/*
+!resources/licenses/.gitkeep
